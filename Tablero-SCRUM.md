@@ -1,4 +1,6 @@
 ## **COLUMNAS**
+![image](https://github.com/Randev-ar/scrum/assets/57472490/4292d4fd-8f4d-4963-9988-5d4aa39a1dda)
+
 - **🆕 New**: En esta columna se registran nuevas ideas o propuestas de tareas o historias de usuario que aún no han sido revisadas o priorizadas. Una vez que estas propuestas son evaluadas y priorizadas, se pueden mover al Backlog o al sprint actual.
 - **📋 Product Backlog:** Esta columna muestra todas las historias de usuario y tareas que están pendientes de ser trabajadas en futuros sprints. Aquí se encuentran las tareas que han sido priorizadas para ser incluidas en un sprint, y se van seleccionando en función de su importancia y valor para el producto.
 - **🔖 Sprint Backlog**: Esta columna muestra todas las tareas que deben realizarse durante el sprint. Aquí se encuentran las historias de usuario y las tareas que deben completarse para cumplir con los objetivos del sprint.
