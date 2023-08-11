@@ -1,5 +1,5 @@
-* Autor: Facundo Toffolo Pasquini @faqtoff 
-* Fecha: 24/09/2022
+* Autor: Facundo Toffolo Pasquini @faqtoff <facundo.toffolo@randev.com.ar>
+* Fecha: 11/08/2023
 El objetivo de este proyecto es adaptar SCRUM a los flujos de trabajo de GitHub, poder practicar y capacitar a nuevos integrantes de los equipos que lo utilicen.
 Bibliografia:
 - [SCRUM - Simplificado](https://github.com/Randev-ar/scrum/blob/main/docs/Scrum%20-%20Simplificado.pdf)
