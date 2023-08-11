@@ -1,4 +1,4 @@
-## Vistas
+## **VISTAS**
 ![image](https://github.com/Randev-ar/scrum/assets/57472490/d4a25ebc-d3d8-492f-a97a-7f174b0f9aa5)
 
 
@@ -13,5 +13,5 @@
 - **👀 In review**: Después de completar una tarea, se mueve a esta columna para revisión. Otros miembros del equipo o responsables del control de calidad revisan el trabajo antes de que se marque como finalizado.
 - **✅ Done**: Una vez que una tarea ha sido revisada y aprobada, se mueve a esta columna. Aquí se encuentran todas las tareas que se han completado exitosamente durante el sprint.
 
-## Graficos
+## **GRAFICOS**
 
