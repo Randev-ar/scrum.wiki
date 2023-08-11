@@ -1,1 +1,10 @@
-Tablero Scrum
+# Tablero Scrum
+
+## **COLUMNAS**
+- **🆕 New**: En esta columna se registran nuevas ideas o propuestas de tareas o historias de usuario que aún no han sido revisadas o priorizadas. Una vez que estas propuestas son evaluadas y priorizadas, se pueden mover al Backlog o al sprint actual.
+- **📋 Product Backlog:** Esta columna muestra todas las historias de usuario y tareas que están pendientes de ser trabajadas en futuros sprints. Aquí se encuentran las tareas que han sido priorizadas para ser incluidas en un sprint, y se van seleccionando en función de su importancia y valor para el producto.
+- **🔖 Sprint Backlog**: Esta columna muestra todas las tareas que deben realizarse durante el sprint. Aquí se encuentran las historias de usuario y las tareas que deben completarse para cumplir con los objetivos del sprint.
+- **🏗 In progress**: Una vez que un miembro del equipo selecciona una tarea para trabajar en ella, se mueve a esta columna. Aquí se indican las tareas que están siendo actualmente trabajadas y están en proceso de completarse.
+- **⛔️ On Hold**: Si un miembro del equipo encuentra un obstáculo o una dependencia que impide que continúe con su tarea, la mueve a esta columna. Se registra el motivo del bloqueo y se trabaja para resolverlo.
+- **👀 In review**: Después de completar una tarea, se mueve a esta columna para revisión. Otros miembros del equipo o responsables del control de calidad revisan el trabajo antes de que se marque como finalizado.
+- **✅ Done**: Una vez que una tarea ha sido revisada y aprobada, se mueve a esta columna. Aquí se encuentran todas las tareas que se han completado exitosamente durante el sprint.
