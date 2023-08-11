@@ -1,0 +1,8 @@
+  * [Home](https://github.com/Randev-ar/scrum/wiki)
+  * [SCRUM](https://github.com/Randev-ar/scrum/wiki/SCRUM)
+  * [Configuración del Tablero SCRUM](https://github.com/Randev-ar/scrum/wiki/Configuraci%C3%B3n--del-Tablero-SCRUM)
+  * [Tablero SCRUM](https://github.com/Randev-ar/scrum/wiki/Tablero-SCRUM)
+    * [Team Backlog](https://github.com/Randev-ar/scrum/wiki/Tablero-SCRUM)
+    * [Sprints](https://github.com/Randev-ar/scrum/wiki/Tablero-SCRUM)
+    * [Current Tasks](https://github.com/Randev-ar/scrum/wiki/Tablero-SCRUM)
+  * [Graficos](https://github.com/Randev-ar/scrum/wiki/Graficos-del-Tablero-SCRUM)
