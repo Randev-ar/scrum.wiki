@@ -1,5 +1,3 @@
-# Tablero Scrum
-
 ## **COLUMNAS**
 - **🆕 New**: En esta columna se registran nuevas ideas o propuestas de tareas o historias de usuario que aún no han sido revisadas o priorizadas. Una vez que estas propuestas son evaluadas y priorizadas, se pueden mover al Backlog o al sprint actual.
 - **📋 Product Backlog:** Esta columna muestra todas las historias de usuario y tareas que están pendientes de ser trabajadas en futuros sprints. Aquí se encuentran las tareas que han sido priorizadas para ser incluidas en un sprint, y se van seleccionando en función de su importancia y valor para el producto.
