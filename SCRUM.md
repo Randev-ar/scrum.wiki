@@ -4,7 +4,7 @@
 
 
 
-### Diccionario
+# Diccionario
 - Un **sprint** es un período breve de tiempo fijo en el que un equipo de scrum trabaja para completar una cantidad de trabajo establecida. Los sprints se encuentran en el corazón de las metodologías scrum y ágil, y hacer bien los sprints ayudará a tu equipo ágil a lanzar mejor software con menos quebraderos de cabeza.
 - Las **historias**, también llamadas "**historias de usuario**", son breves requisitos o solicitudes escritas desde el punto de vista del usuario final.
 - Los **epics / milestones** son grandes cantidades de trabajo que se pueden desglosar en un número de tareas más pequeñas (llamadas "historias").
