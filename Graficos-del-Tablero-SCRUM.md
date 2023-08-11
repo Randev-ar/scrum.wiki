@@ -9,8 +9,12 @@ El tablero SCRUM de Randev tiene preconfigurados unos gráficos que pueden reali
 
 ![image](https://github.com/Randev-ar/scrum/assets/57472490/8b64901a-38a8-4042-b277-a9166aaa1ebf)
 
+## **Status chart**
+
 El primer grafico es un grafico Standard generado por GitHub. El mismo te muestra la cantidad de issues existentes en cada columna del tablero:
 ![image](https://github.com/Randev-ar/scrum/assets/57472490/8401ebb1-c496-47a9-93c5-84744719cbaa)
+
+## **🏁 Velocity**
 
 El apartado **🏁 Velocity** mostrara la velocidad del equipo scrum durante cada sprint. La misma se calcula y genera automáticamente gracias a los filtros establecidos en la barra superior del grafico, los cuales filtran todas las issues con el label `US` (User Story), y también la configuración establecida en la sección de `Configuración`
 
