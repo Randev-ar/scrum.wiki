@@ -1,0 +1,2 @@
+![image](https://github.com/Randev-ar/scrum/assets/57472490/2e5f2510-9d41-4fe3-a67a-a3fa74e30f18)
+En esta columna se resumirán los estados de las tareas sin resolver de todas las historias. Se puede manejar como un tablero KANBAN tradicional
